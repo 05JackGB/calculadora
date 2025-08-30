@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculadora</title>
+  <meta name="description" content="Calculadora web con HTML, CSS y JavaScript (sin frameworks)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="wrap" aria-labelledby="appTitle">
+    <h1 id="appTitle" class="sr-only">Calculadora</h1>
+
+    <section class="calc" role="application" aria-label="Calculadora">
+      <div class="display" role="textbox" aria-live="polite">
+        <div id="history" class="history" aria-hidden="true"></div>
+        <div id="screen" class="screen" title="Resultado">0</div>
+      </div>
+
+      <div class="keys" id="keys" role="group" aria-label="Teclado de la calculadora">
+        <!-- fila 1 -->
+        <button data-fn="ac" class="fn">AC</button>
+        <button data-fn="del" class="fn">DEL</button>
+        <button data-fn="sign" class="fn">±</button>
+        <button data-op="/" class="op">÷</button>
+        <!-- fila 2 -->
+        <button data-num="7">7</button>
+        <button data-num="8">8</button>
+        <button data-num="9">9</button>
+        <button data-op="*" class="op">×</button>
+        <!-- fila 3 -->
+        <button data-num="4">4</button>
+        <button data-num="5">5</button>
+        <button data-num="6">6</button>
+        <button data-op="-" class="op">−</button>
+        <!-- fila 4 -->
+        <button data-num="1">1</button>
+        <button data-num="2">2</button>
+        <button data-num="3">3</button>
+        <button data-op="+" class="op">+</button>
+        <!-- fila 5 -->
+        <button data-fn="percent" class="fn">%</button>
+        <button data-num="0" class="zero">0</button>
+        <button data-dot="," class="dot">,</button>
+        <button data-fn="eq" class="eq">=</button>
+      </div>
+    </section>
+
+    <footer class="foot">Hecha con HTML, CSS y JS. Soporta teclado físico (0–9, ., +, -, *, /, %, Enter, Backspace, Escape).</footer>
+  </main>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
